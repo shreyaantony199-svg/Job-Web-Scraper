@@ -1,0 +1,16 @@
+[
+  {
+    "id": "29099523-f9a5-4dcc-b1a7-5de489176fde",
+    "name": "Shreya Antony",
+    "email": "candidate_1788894325182@example.com",
+    "password": "$2b$10$Mwsv1Mcbjh28cmnZBGQnrOSfUsxuCH3HGe8z9B1aIf9sHw.ugSiNa",
+    "createdAt": "2026-09-08T19:05:25.256Z"
+  },
+  {
+    "id": "3ad8cc3c-078d-446b-b28b-ac6d5e03b51a",
+    "name": "Shreya Antony",
+    "email": "shreyaantony199@gmail.com",
+    "password": "$2b$10$dIs723rVo4qGeF8TDZJdwu3oWHtmw6C4YtFecKW1QfSV1UMpCfN4y",
+    "createdAt": "2026-09-08T19:10:35.479Z"
+  }
+]
